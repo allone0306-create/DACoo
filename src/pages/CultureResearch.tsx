@@ -88,7 +88,7 @@ export const geomorphicSites: GeomorphicSite[] = [
     region: '川南矿床 · 工业遗迹',
     coordinates: '29.35° N, 104.77° E',
     medium: '耐候锈钢与古烧红砖',
-    title: '铁骨红砖 —— 自贡旧盐仓的生态修复与时间剧场',
+    title: '铁骨红砖 —— 旧盐仓的生态修复与时间剧场',
     tags: ['天车铁骨', '耐候锈钢板', '静水面反射'],
     img: 'https://pub-655d319cb92e4da68aab5b9d0f23b929.r2.dev/AI/%E5%8E%82%E6%88%BF.png',
     images: [
