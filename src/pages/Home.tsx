@@ -106,7 +106,7 @@ const Home: React.FC = () => {
           <div className="space-y-4">
             <h1 className="text-3xl sm:text-5xl md:text-7xl font-serif-sc leading-[1.2] text-white tracking-tight">
               未来的文旅，<br />
-              苏活的本源，<br />
+              生活的本源，<br />
               是<span className="italic text-[#c5a059] font-light opacity-95">另一种生活。</span>
             </h1>
             <h2 className="text-lg md:text-2xl font-serif-sc text-white/60 tracking-wide leading-relaxed">
@@ -151,7 +151,7 @@ const Home: React.FC = () => {
         <div className="lg:col-span-5 flex flex-col justify-between py-4">
           <div className="space-y-6">
             <h2 className="text-3xl md:text-5xl font-serif-sc leading-tight text-white/90">
-              我们不是<span className="underline underline-offset-8 decoration-[#c5a059]/35 block mt-2">设计公司。</span>
+              我们不只是<span className="underline underline-offset-8 decoration-[#c5a059]/35 block mt-2">设计公司。</span>
             </h2>
           </div>
 
@@ -245,7 +245,7 @@ const Home: React.FC = () => {
                 <div className="w-16 h-16 rounded-full border border-[#c5a059]/50 flex items-center justify-center text-white backdrop-blur-md bg-black/20">
                   <div className="ml-1.5 w-0 h-0 border-t-[8px] border-t-transparent border-l-[14px] border-l-[#c5a059] border-b-[8px] border-b-transparent" />
                 </div>
-                <span className="text-[10px] tracking-[0.4em] text-white/50 uppercase font-mono">点击播放沉浸式企业符号</span>
+                <span className="text-[10px] tracking-[0.4em] text-white/50 uppercase font-mono">点击播放</span>
               </motion.div>
             )}
           </AnimatePresence>
