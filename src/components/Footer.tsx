@@ -68,7 +68,7 @@ const Footer: React.FC = () => {
               <div className="h-8 w-px bg-white/10" />
               <div className="flex flex-col">
                 <span className="text-[8px] tracking-[0.4em] font-light opacity-30 uppercase text-white">Design · Art · Culture</span>
-                <span className="text-[9px] font-serif-sc tracking-[0.4em] text-white/60 mt-0.5">达成于心 · 成功于行</span>
+                <span className="text-[9px] font-serif-sc tracking-[0.4em] text-white/60 mt-0.5">达于心 · 成于行</span>
               </div>
             </div>
             
